@@ -89,4 +89,167 @@
 .form-items {
     height: 80%;
     width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.name-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#name {
+    color: #2C3E38;
+    font-size: 16px;
+    font-family: "Google Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    align-self: flex-start;
+    position: relative;
+    left: 35px;
+    bottom: 10px;
+}
+
+#name-input {
+    font-size: 16px;
+    height: 40px;
+    width: 360px;
+    padding: 5px 20px;
+    border-radius: 5px;
+    border: 1px solid #D8E4E0;
+}
+
+.email-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#email {
+    color: #2C3E38;
+    font-size: 16px;
+    font-family: "Google Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    align-self: flex-start;
+    position: relative;
+    left: 35px;
+    bottom: 10px;
+}
+
+#email-input {
+    font-size: 16px;
+    height: 40px;
+    width: 360px;
+    padding: 5px 20px;
+    border-radius: 5px;
+    border: 1px solid #D8E4E0;
+}
+
+.password-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#password {
+    color: #2C3E38;
+    font-size: 16px;
+    font-family: "Google Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    align-self: flex-start;
+    position: relative;
+    left: 35px;
+    bottom: 10px;
+}
+
+#password-input {
+    font-size: 16px;
+    height: 40px;
+    width: 360px;
+    padding: 5px 20px;
+    border-radius: 5px;
+    border: 1px solid #D8E4E0;
+}
+
+#name-input:hover, #email-input:hover, #password-input:hover {
+    box-shadow: 1px 1px 3px rgba(36, 92, 44, 0.75);
+    border-color: rgba(45, 106, 53, 0.5);
+}
+
+.checkbox-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    margin-left: 30px;
+    position: relative;
+    bottom: 15px;
+}
+
+#checkbox {
+    border-color: 1px solid #B8CECA;
+}
+
+#terms-and-conditions {
+    margin: 0px 0px 0px 5px;
+    font-size: 12px;
+    font-family: "Google Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+#terms-and-conditions p:hover {
+    text-decoration: underline;
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#sign-up {
+    color: #ffffff;
+    height: 50px;
+    width: 400px;
+    border-radius: 5px;
+    background-color: #2D6A35;
+    font-size: 16px;
+    font-family: "Google Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    cursor: pointer;
+    position: relative;
+    bottom: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#sign-up:hover {
+    background-color: #245C2C;
+}
+
+#sign-in {
+    color: #3D4F48;
+    font-size: 12px;
+    font-family: "Google Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    word-spacing: 2px;
+    position: relative;
+    bottom: 10px;
+}
+
+#sign-in p:hover {
+    text-decoration: underline;
 }
