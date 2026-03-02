@@ -109,14 +109,14 @@
     font-style: normal;
     align-self: flex-start;
     position: relative;
-    left: 35px;
+    left: 25px;
     bottom: 10px;
 }
 
 #name-input {
     font-size: 16px;
     height: 40px;
-    width: 360px;
+    width: 340px;
     padding: 5px 20px;
     border-radius: 5px;
     border: 1px solid #D8E4E0;
@@ -137,14 +137,14 @@
     font-style: normal;
     align-self: flex-start;
     position: relative;
-    left: 35px;
+    left: 25px;
     bottom: 10px;
 }
 
 #email-input {
     font-size: 16px;
     height: 40px;
-    width: 360px;
+    width: 340px;
     padding: 5px 20px;
     border-radius: 5px;
     border: 1px solid #D8E4E0;
@@ -165,14 +165,14 @@
     font-style: normal;
     align-self: flex-start;
     position: relative;
-    left: 35px;
+    left: 25px;
     bottom: 10px;
 }
 
 #password-input {
     font-size: 16px;
     height: 40px;
-    width: 360px;
+    width: 340px;
     padding: 5px 20px;
     border-radius: 5px;
     border: 1px solid #D8E4E0;
@@ -197,6 +197,7 @@
 }
 
 #terms-and-conditions {
+    color: #3D4F48;
     margin: 0px 0px 0px 5px;
     font-size: 12px;
     font-family: "Google Sans", sans-serif;
